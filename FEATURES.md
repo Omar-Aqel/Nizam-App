@@ -2,9 +2,9 @@
 
 <h1 align="center">Nizam — all features · كل الميزات</h1>
 
-<p align="center">Version 2.9.0 · <a href="#english">English</a> · <a href="#بالعربية">العربية</a></p>
+<p align="center">Version 2.10.0 · <a href="#english">English</a> · <a href="#بالعربية">العربية</a></p>
 
-<p align="center"><img src="docs/screenshots/overview.jpg" width="820" alt="Nizam Overview, Graphite theme, light mode: greeting, weather, today's progress, numbers strip, priorities and schedule" /></p>
+<p align="center"><img src="docs/screenshots/overview.jpg" width="820" alt="Nizam Overview, Graphite theme, light mode: greeting, weather, day progress, four key numbers, priorities and the schedule with a now line" /></p>
 
 ---
 
@@ -21,9 +21,10 @@
 <img src="docs/screenshots/overview-dark.jpg" width="640" alt="Overview in dark mode" />
 
 - **Greeting with your name** and a one-line summary of the day ("Today: 1 left to do · 2 on your calendar").
-- **Weather:** your city, the sky outside and the temperature, with today's high and low. Click it to change the city.
+- **Weather** next to the date: your city, the sky outside and the temperature. Click it to change the city.
 - **Today's progress:** one ring for tasks + habits done today, with a breakdown.
-- **Numbers strip:** today's tasks, habits, month spending and what's next on the calendar.
+- **Four key numbers** that appear nowhere else on the page: **safe to spend per day** for the rest of the month, **focus today** (time logged on habits + focus sessions), **calories left** and **next up** (the next timed event, reminder or interview today). A number is left out when you hide its page.
+- **A "now" marker:** a small orange dot before the date and a line in the schedule and today's reminders between what's past and what's next.
 - **Cards:** today's priorities, schedule, today's reminders, *Did you know?*, budget and spending by category, habits check-in, health snapshot, job pipeline and quick notes.
 - **Did you know?** A new general-knowledge fact each time you open the app (technology, space, science, history, geography, nature, the human body, language), with arrows for more. Works offline.
 - **Customize it:** hide anything (weather, progress, quick actions, numbers strip, any card), drag cards into your own order and make each one narrow, wide or a full row. A live preview shows the result.
@@ -48,7 +49,8 @@
 ### Habits
 
 - Daily check-in, current and best streak.
-- **A whole year at a glance:** a heatmap per habit, darker on days you spent more time; switch years.
+- **A whole year at a glance:** a heatmap per habit, darker on days you spent more time; today is ringed in orange; switch years.
+- **Keyboard friendly:** Tab to the map, arrows move between days (← → a week), Home / End jump to 1 January / today, Enter edits the day.
 - **Time per habit:** +15 m, +30 m, +1 h or exact minutes, for any day; totals per habit and year.
 - A colour, description and resource links (a course, a playlist) for each habit.
 - Finished focus-timer sessions can count toward a habit.
@@ -120,7 +122,7 @@
 ### Appearance
 
 - **Five themes, each a whole look** (colours, shapes, buttons, Arabic + Latin fonts): Classic, Sand, Tonal, Soft (One UI) and Flat. Light and dark mode.
-- **Fine-tune:** five colour palettes (Forest & Gold, Sand, Nizam Indigo, Azure & Navy, Graphite) and **9 fonts**, three text sizes, a *Reduce animations* switch.
+- **Fine-tune:** five colour palettes (Forest & Gold, Sand, Nizam Indigo, Azure & Navy, Graphite) and **10 fonts** (default: Geist for English and numbers + Vazirmatn for Arabic), three text sizes, a *Reduce animations* switch.
 - Serif headings in the Sand theme: EB Garamond, Noto Naskh Arabic for Arabic.
 - **Settings** in one large window with the sections listed on the side.
 
@@ -168,9 +170,10 @@
 ### النظرة العامة
 
 - **ترحيب باسمك** وملخص ليومك في سطر واحد.
-- **الطقس:** اسم مدينتك وحالة الطقس ودرجة الحرارة مع العظمى والصغرى، واضغط عليه لتغيير المدينة.
+- **الطقس** بجانب التاريخ: اسم مدينتك وحالة الطقس ودرجة الحرارة، واضغط عليه لتغيير المدينة.
 - **تقدّم اليوم:** حلقة واحدة للمهام والعادات المنجزة.
-- **شريط الأرقام:** مهام اليوم، العادات، مصروف الشهر، والموعد التالي.
+- **أربعة أرقام لا تتكرر في الصفحة:** المتاح للصرف يوميًا حتى آخر الشهر، وقت التركيز اليوم، السعرات المتبقية، والموعد القادم (موعد أو تذكير أو مقابلة). يُخفى الرقم إذا أخفيت صفحته.
+- **علامة «الآن»:** نقطة برتقالية صغيرة قبل التاريخ، وخط في الجدول وتذكيرات اليوم بين ما مضى وما هو قادم.
 - **البطاقات:** أولويات اليوم، جدول المواعيد، تذكيرات اليوم، «هل تعلم؟»، الميزانية، العادات، الصحة، مسار التوظيف، والملاحظات السريعة.
 - **هل تعلم؟** معلومة عامة جديدة كل مرة تفتح التطبيق (تقنية، فضاء، علوم، تاريخ، جغرافيا، طبيعة، جسم الإنسان، لغة)، وتعمل بدون إنترنت.
 - **خصّصها كما تحب:** أخفِ أي شيء، رتّب البطاقات بالسحب، واجعل كل بطاقة ضيقة أو عريضة أو بعرض السطر، مع معاينة مباشرة.
@@ -188,7 +191,8 @@
 ### العادات
 
 - تسجيل يومي وسلسلة الإنجاز الحالية والأفضل.
-- **السنة كاملة في نظرة:** خريطة حرارية لكل عادة، أغمق في الأيام التي قضيت فيها وقتًا أطول.
+- **السنة كاملة في نظرة:** خريطة حرارية لكل عادة، أغمق في الأيام التي قضيت فيها وقتًا أطول، واليوم محاط بالبرتقالي.
+- **من لوحة المفاتيح:** Tab للوصول إلى الخريطة، والأسهم للتنقل بين الأيام، وHome / End لأول السنة واليوم، وEnter لتعديل اليوم.
 - **الوقت لكل عادة** لأي يوم، مع المجموع لكل عادة وكل سنة، ولون ووصف وروابط لكل عادة.
 - جلسات مؤقت التركيز يمكن أن تُحسب لعادة.
 
@@ -241,7 +245,7 @@
 ### المظهر
 
 - خمسة ثيمات، كل واحد شكل كامل بألوانه وأشكاله وخطوطه العربية والإنجليزية: الكلاسيكي، الرملي (عناوين بخط النسخ)، النغمي (Material)، الناعم (One UI) والمسطّح. وضع فاتح وداكن.
-- تخصيص اختياري: خمس باقات ألوان و9 خطوط، وثلاثة أحجام للنص.
+- تخصيص اختياري: خمس باقات ألوان و10 خطوط (الافتراضي Vazirmatn للعربية وGeist للإنجليزية والأرقام)، وثلاثة أحجام للنص.
 - **الإعدادات** في نافذة واحدة كبيرة والأقسام على الجانب.
 
 ### المؤثرات

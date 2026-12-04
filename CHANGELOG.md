@@ -2,6 +2,29 @@
 
 Release notes for Nizam. The latest installer is on the [releases page](https://github.com/Omar-Aqel/Nizam-App/releases/latest).
 
+### v2.10.0 — a calmer, sharper design
+
+- **New default font:** Geist for English and numbers, Vazirmatn for Arabic, with taller Arabic line heights so letters and marks are never cut. Classic users who never changed the font move to it once; other themes keep their fonts.
+- **Overview redesigned:**
+  - The hero now holds the date, weather, greeting and one day-progress ring, with quieter quick actions.
+  - A new numbers strip shows only what the page doesn't already show: safe to spend per day, focus time today, calories left and what's next across the calendar, reminders and interviews. A number is hidden when you hide its page.
+  - The cards alternate wide and narrow sides.
+- **"Now" marker:** the logo's orange dot now marks today and the current time: before the date, as a line in the schedule and today's reminders, on today in the calendar, the habit heatmap and the charts.
+- **Quieter header:** the slogan under each page title is gone, *Create* is a plain button with a menu, and the sidebar no longer repeats the task count.
+- **Calmer charts:**
+  - Spending trend, weekly calories and the weight chart are taller and grey.
+  - The selected bar is the only colour, and going over a limit shows in red text.
+- **Habits load much faster:** each year heatmap is now one drawing with a single tooltip. It also works from the keyboard: Tab to the map, arrows move between days, Home / End jump to 1 January / today, Enter edits the day.
+- **Fixes everywhere:**
+  - Fields and buttons no longer change shape when focused, and dialogs follow the theme's corners and colours.
+  - No letter-spacing on Arabic text.
+  - Hover effects no longer glow, and dark scrollbars and menus appear in dark mode.
+  - Big numbers no longer get cut on phones, and the phone create button no longer covers content.
+  - Toasts and the update banner no longer overlap.
+  - The drawing toolbar no longer sits above dialogs.
+  - Clearer contrast for small grey text.
+  - Budget pace text is honest when you're on track to go over.
+
 ### v2.9.0 — themes as whole looks
 
 - **Each theme is a whole look:** picking a theme now changes the shapes, buttons and fonts as well as the colours, with an Arabic and a Latin font for each. **Fine-tune** below still changes only colours or only the font.

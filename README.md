@@ -10,7 +10,7 @@ Arabic & English · works offline · no account, no server · your data never le
   <a href="FEATURES.md">All features</a> · <a href="CHANGELOG.md">Changelog</a> · <a href="#بالعربية">العربية ↓</a>
 </p>
 
-<p align="center"><img src="docs/screenshots/overview.jpg" width="880" alt="Nizam Overview in the Graphite theme, light mode: greeting, Jerusalem weather, today's progress, a numbers strip, today's priorities and the schedule" /></p>
+<p align="center"><img src="docs/screenshots/overview.jpg" width="880" alt="Nizam Overview in the Graphite theme, light mode: greeting with Jerusalem weather and the day-progress ring, a strip of four key numbers, today's priorities and the schedule with a now line" /></p>
 
 <table>
   <tr>
@@ -65,6 +65,15 @@ Arabic & English · works offline · no account, no server · your data never le
 
 **Updates are automatic.** You install once; Nizam downloads new versions in the background and shows **Update ready → Install now**. If you ignore it, the update installs when you close the app. Your data is kept across updates.
 
+## What's new in 2.10
+
+- **A calmer, sharper design** across the app, with a new default font: **Geist** for English and numbers, **Vazirmatn** for Arabic, and roomier Arabic lines so nothing is cut off.
+- **A new home screen:** the date, weather, greeting and today's progress at the top, then four numbers you won't find anywhere else: how much you can **safely spend per day**, your **focus time today**, **calories left** and **what's next**.
+- **A "now" marker:** a small orange dot shows today and the current time in your schedule, reminders, calendar, habits and charts.
+- **Quieter header and calmer charts**, so the important number stands out.
+- **Habits open much faster**, and the year map works from the keyboard (arrows, Home / End, Enter).
+- **Lots of small fixes** for Arabic text, dark mode and phones.
+
 ## What's new in 2.9
 
 - **Themes are whole looks now.** Picking a theme changes the shapes, buttons and fonts too, not only the colours, with a font for Arabic and one for English.
@@ -105,7 +114,7 @@ Pick one in **Settings → Appearance → Theme**.
 
 | | |
 |---|---|
-| **Home** | Greeting, weather, today's progress, key numbers and cards you arrange yourself |
+| **Home** | Greeting, weather, today's progress, four key numbers (safe to spend, focus, calories, next up) and cards you arrange yourself |
 | **Tasks** | Priorities, categories, due dates, grouped by day |
 | **Calendar** | Your events plus Google Calendar / Outlook subscriptions |
 | **Habits** | Streaks, a year heatmap and the hours you spend on each habit |
@@ -131,6 +140,7 @@ Everything in detail: **[FEATURES.md](FEATURES.md)**.
 
 | Version | Date | Highlights |
 |---|---|---|
+| **2.10.0** | 2026-12-04 | A calmer design: new Geist + Vazirmatn font, new home screen with four key numbers, an orange "now" marker, calmer charts, faster habits with keyboard support, many fixes |
 | **2.9.0** | 2026-11-27 | Themes as whole looks (shapes + Arabic and Latin fonts), new Sand and Tonal themes, sharper Flat |
 | **2.8.0** | 2026-11-26 | Reminders, weather, Did you know?, customisable home screen and sidebar, new Settings, welcome tour, right-click menu, notebook drawing + PDF export, working see-through window |
 | **2.7.1** | 2026-11-24 | Settings → About: version, developer and copyright |
@@ -170,9 +180,18 @@ Copyright © 2026 Omar Aqel. All rights reserved. Nizam is free to download and 
 
 **التحديثات تلقائية:** تثبّت التطبيق مرة واحدة، وينزّل نظام الإصدارات الجديدة في الخلفية ثم يظهر زر **«ثبّت الآن»**. بياناتك تبقى كما هي بعد كل تحديث.
 
-### الجديد في الإصدار 2.9
+### الجديد في الإصدار 2.10
 
 <p align="center"><img src="docs/screenshots/theme-sand-ar.jpg" width="820" alt="الصفحة الرئيسية بالعربية في الثيم الرملي" /></p>
+
+- **تصميم أهدأ وأوضح** في كل التطبيق، مع خط افتراضي جديد: **Vazirmatn** للعربية و**Geist** للإنجليزية والأرقام، ومسافات أسطر أريح للعربي فلا تُقصّ الحروف.
+- **صفحة رئيسية جديدة:** التاريخ والطقس والترحيب وتقدّم اليوم في الأعلى، ثم أربعة أرقام لا تجدها في مكان آخر: **المتاح للصرف يوميًا**، و**وقت التركيز اليوم**، و**السعرات المتبقية**، و**الموعد القادم**.
+- **علامة «الآن»:** نقطة برتقالية صغيرة تدلّ على اليوم والوقت الحالي في الجدول والتذكيرات والتقويم والعادات والرسوم.
+- **شريط علوي أهدأ ورسوم أوضح** يبرز فيها الرقم المهم فقط.
+- **صفحة العادات أسرع بكثير**، وخريطة السنة تعمل من لوحة المفاتيح (الأسهم وHome / End وEnter).
+- **إصلاحات كثيرة** للنص العربي والوضع الداكن والهاتف.
+
+### الجديد في الإصدار 2.9
 
 - **كل ثيم صار شكلاً كاملاً:** اختيار الثيم يغيّر الأشكال والأزرار والخطوط أيضاً، بخط للعربي وخط للإنجليزي، وليس الألوان فقط.
 - **الثيم الرملي (جديد):** ورق كريمي، وشريط أخضر غامق، وأزرار لافندر بإطار داكن، وعناوين بخط النسخ العربي الجميل.
@@ -191,7 +210,7 @@ Copyright © 2026 Omar Aqel. All rights reserved. Nizam is free to download and 
 
 ### ماذا يقدّم نظام؟
 
-- **الصفحة الرئيسية:** يومك كله في شاشة واحدة، مع الطقس وبطاقات ترتّبها بنفسك.
+- **الصفحة الرئيسية:** يومك كله في شاشة واحدة، مع الطقس وتقدّم اليوم وأربعة أرقام مفيدة وبطاقات ترتّبها بنفسك.
 - **المهام:** أولويات وتصنيفات ومواعيد، مجمّعة حسب اليوم.
 - **التقويم:** مواعيدك مع ربط **تقويم Google أو Outlook**.
 - **العادات:** سلاسل إنجاز، وخريطة للسنة كاملة، وعدد الساعات لكل عادة.

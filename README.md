@@ -1,13 +1,13 @@
-<p align="center"><img src="icon.png" width="88" alt="Nizam logo: a white N on a graphite gradient with an orange dot" /></p>
+<p align="center"><img src="icon.png" width="88" alt="Nizam logo: a white N on a solid graphite tile with an orange dot" /></p>
 
 <h1 align="center">Nizam · نظام</h1>
 
-<p align="center"><b>Your day, money, habits, health and notes in one calm, private app.</b><br/>
-Arabic & English · works offline · no account, no server · your data never leaves your computer</p>
+<p align="center"><b>Tasks, money, habits, health and notes in one private app.</b><br/>
+Arabic and English · works offline · no account, no server · your data never leaves your computer</p>
 
 <p align="center">
-  <a href="https://github.com/Omar-Aqel/Nizam-App/releases/latest"><b>⬇ Download the latest version for Windows</b></a><br/>
-  <a href="FEATURES.md">All features</a> · <a href="CHANGELOG.md">Changelog</a> · <a href="#بالعربية">العربية ↓</a>
+  <a href="https://github.com/Omar-Aqel/Nizam-App/releases/latest"><b>Download the latest version for Windows</b></a><br/>
+  <a href="FEATURES.md">All features</a> · <a href="CHANGELOG.md">Changelog</a> · <a href="#بالعربية">العربية</a>
 </p>
 
 <p align="center"><img src="docs/screenshots/overview.jpg" width="880" alt="Nizam Overview in the Graphite theme, light mode: greeting with Jerusalem weather and the day-progress ring, a strip of four key numbers, today's priorities and the schedule with a now line" /></p>
@@ -65,22 +65,26 @@ Arabic & English · works offline · no account, no server · your data never le
 
 **Updates are automatic.** You install once; Nizam downloads new versions in the background and shows **Update ready → Install now**. If you ignore it, the update installs when you close the app. Your data is kept across updates.
 
-## What's new in 2.10
+## Next release: 2.11
 
-- **A calmer, sharper design** across the app, with a new default font: **Geist** for English and numbers, **Vazirmatn** for Arabic, and roomier Arabic lines so nothing is cut off.
-- **A new home screen:** the date, weather, greeting and today's progress at the top, then four numbers you won't find anywhere else: how much you can **safely spend per day**, your **focus time today**, **calories left** and **what's next**.
-- **A "now" marker:** a small orange dot shows today and the current time in your schedule, reminders, calendar, habits and charts.
-- **Quieter header and calmer charts**, so the important number stands out.
-- **Habits open much faster**, and the year map works from the keyboard (arrows, Home / End, Enter).
-- **Lots of small fixes** for Arabic text, dark mode and phones.
+Coming soon. It will appear under [Releases](https://github.com/Omar-Aqel/Nizam-App/releases) and install itself over your current version.
 
-## What's new in 2.9
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/weekly-review.jpg" alt="Weekly review dialog on the home screen: tasks, habits, spending against last week, health averages, reminders and bills coming up" /><p align="center"><sub><b>Weekly review</b> · the last seven days in one place</sub></p></td>
+    <td width="50%"><img src="docs/screenshots/bills.jpg" alt="Bills and subscriptions on the Expenses page: monthly cost, what is left to pay this month, and three bills with due dates and Mark paid buttons" /><p align="center"><sub><b>Bills and subscriptions</b> · due dates and one-tap payment</sub></p></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/checkin.jpg" alt="Daily check-in on the Health page: hours slept, mood and energy with seven-day averages" /><p align="center"><sub><b>Daily check-in</b> · sleep, mood and energy</sub></p></td>
+    <td><img src="docs/screenshots/templates.jpg" alt="Notebook Templates menu: blank page, meeting notes, daily journal, weekly plan, project brief, book notes and checklist" /><p align="center"><sub><b>Page templates</b> · start a notebook page from a layout</sub></p></td>
+  </tr>
+</table>
 
-- **Themes are whole looks now.** Picking a theme changes the shapes, buttons and fonts too, not only the colours, with a font for Arabic and one for English.
-- **New Sand theme:** cream paper, a deep green banner, lavender buttons with an ink outline, and serif headings (with an elegant Naskh font for Arabic).
-- **New Tonal theme:** soft tinted surfaces and pill buttons in Nizam Indigo, with Google Sans Flex.
-- **Sharper Flat** and a new font for **Soft** (Readex Pro).
-- **Fine-tune:** after picking a theme you can still change only the colours or only the font.
+- **Weekly review.** One button summarises your last seven days: tasks due, habit check-ins, spending against the week before, health averages, reminders ticked and bills coming up. Save it as a notebook page with a "Next week" checklist.
+- **Bills and subscriptions.** Add rent, internet or a subscription once (weekly, monthly or yearly). Nizam shows what is due or overdue, what it all costs per month and what is left to pay this month. *Mark paid* logs the expense for you.
+- **Daily check-in.** Hours slept, mood and energy for each day, with a 7-day average.
+- **Notebook templates.** Meeting notes, daily journal, weekly plan, project brief, reading notes and a checklist, in Arabic or English.
+- **Update message and logo.** The "update ready" message now follows your theme, dark mode and font, and the logo is flatter.
 
 ## Five themes
 
@@ -101,28 +105,19 @@ Pick one in **Settings → Appearance → Theme**.
   </tr>
 </table>
 
-## What's new in 2.8
-
-- **Reminders:** "water the plants every 3 days", "call grandma on Friday and Monday" — a notification at the time you pick, a tick on the home screen, and the last 7 times at a glance.
-- **Weather** on the home screen (your city, the sky, the temperature) and **Did you know?** — a new interesting fact every time you open the app.
-- **Make it yours:** customise the home screen (hide anything, reorder cards, choose their width), collapse the sidebar to icons (**Ctrl + \\**), reorder or hide pages.
-- **A welcome tour** that asks your name and city, a new **Settings** window, and a **right-click menu** for cut / copy / paste.
-- **Notebook:** drawing pen, export a page as PDF, full screen, links with your own text, images you can drag to the desktop or WhatsApp.
-- **Effects reworked:** the see-through window now works, new backgrounds, smoother hover.
-
 ## What Nizam does
 
 | | |
 |---|---|
-| **Home** | Greeting, weather, today's progress, four key numbers (safe to spend, focus, calories, next up) and cards you arrange yourself |
+| **Home** | Greeting, weather, today's progress, four key numbers (safe to spend, focus, calories, next up), a weekly review and cards you arrange yourself |
 | **Tasks** | Priorities, categories, due dates, grouped by day |
 | **Calendar** | Your events plus Google Calendar / Outlook subscriptions |
 | **Habits** | Streaks, a year heatmap and the hours you spend on each habit |
 | **Reminders** | Recurring notifications: daily, every few days or on chosen weekdays |
-| **Expenses** | Monthly budget, categories, trends, export to Excel |
-| **Health** | Food diary, personal calorie budget, exercise, weight and water |
+| **Expenses** | Monthly budget, categories, trends, bills and subscriptions, export to Excel |
+| **Health** | Food diary, personal calorie budget, exercise, weight, water, and daily sleep, mood and energy |
 | **Jobs** | A drag-and-drop board for your applications, with interview reminders |
-| **Notebook** | Pages with images, files, drawing, sources and paper styles; PDF export |
+| **Notebook** | Pages with templates, images, files, drawing, sources and paper styles; PDF export |
 | **Focus timer** | Any length, automatic breaks, a mini timer while minimised |
 | **Assistant** | `Ctrl + K`: type "صرفت 25 شيكل على قهوة" or "add task call the bank tomorrow" |
 | **Desktop** | Widgets on your desktop, start with Windows, automatic updates |
@@ -166,9 +161,9 @@ Copyright © 2026 Omar Aqel. All rights reserved. Nizam is free to download and 
 
 ## بالعربية
 
-**نظام** تطبيق شخصي يجمع يومك وأموالك وعاداتك وصحتك وملاحظاتك في مكان واحد هادئ. يعمل بدون إنترنت وبدون حساب، وبياناتك لا تغادر جهازك أبداً.
+**نظام** تطبيق شخصي بالعربية والإنجليزية يجمع مهامك وأموالك وعاداتك وصحتك وملاحظاتك. يعمل بدون إنترنت وبدون حساب، وبياناتك لا تغادر جهازك أبداً.
 
-<p align="center"><a href="https://github.com/Omar-Aqel/Nizam-App/releases/latest"><b>⬇ نزّل أحدث إصدار لويندوز</b></a> · <a href="FEATURES.md#بالعربية">كل الميزات</a></p>
+<p align="center"><a href="https://github.com/Omar-Aqel/Nizam-App/releases/latest"><b>نزّل أحدث إصدار لويندوز</b></a> · <a href="FEATURES.md#بالعربية">كل الميزات</a></p>
 
 ### التثبيت
 
@@ -180,45 +175,29 @@ Copyright © 2026 Omar Aqel. All rights reserved. Nizam is free to download and 
 
 **التحديثات تلقائية:** تثبّت التطبيق مرة واحدة، وينزّل نظام الإصدارات الجديدة في الخلفية ثم يظهر زر **«ثبّت الآن»**. بياناتك تبقى كما هي بعد كل تحديث.
 
-### الجديد في الإصدار 2.10
+### الإصدار القادم 2.11
+
+قريبًا في صفحة [الإصدارات](https://github.com/Omar-Aqel/Nizam-App/releases)، ويثبّت نفسه فوق نسختك الحالية.
 
 <p align="center"><img src="docs/screenshots/theme-sand-ar.jpg" width="820" alt="الصفحة الرئيسية بالعربية في الثيم الرملي" /></p>
 
-- **تصميم أهدأ وأوضح** في كل التطبيق، مع خط افتراضي جديد: **Vazirmatn** للعربية و**Geist** للإنجليزية والأرقام، ومسافات أسطر أريح للعربي فلا تُقصّ الحروف.
-- **صفحة رئيسية جديدة:** التاريخ والطقس والترحيب وتقدّم اليوم في الأعلى، ثم أربعة أرقام لا تجدها في مكان آخر: **المتاح للصرف يوميًا**، و**وقت التركيز اليوم**، و**السعرات المتبقية**، و**الموعد القادم**.
-- **علامة «الآن»:** نقطة برتقالية صغيرة تدلّ على اليوم والوقت الحالي في الجدول والتذكيرات والتقويم والعادات والرسوم.
-- **شريط علوي أهدأ ورسوم أوضح** يبرز فيها الرقم المهم فقط.
-- **صفحة العادات أسرع بكثير**، وخريطة السنة تعمل من لوحة المفاتيح (الأسهم وHome / End وEnter).
-- **إصلاحات كثيرة** للنص العربي والوضع الداكن والهاتف.
-
-### الجديد في الإصدار 2.9
-
-- **كل ثيم صار شكلاً كاملاً:** اختيار الثيم يغيّر الأشكال والأزرار والخطوط أيضاً، بخط للعربي وخط للإنجليزي، وليس الألوان فقط.
-- **الثيم الرملي (جديد):** ورق كريمي، وشريط أخضر غامق، وأزرار لافندر بإطار داكن، وعناوين بخط النسخ العربي الجميل.
-- **الثيم النغمي (جديد):** أسطح ملوّنة بهدوء وأزرار بيضاوية بلون نيلي نظام، بخط Google Sans.
-- **المسطّح** صار أدقّ، و**الناعم** بخط Readex Pro الجديد.
-- **تخصيص اختياري:** بعد اختيار الثيم يمكنك تغيير الألوان فقط أو الخط فقط.
-
-### الجديد في الإصدار 2.8
-
-- **التذكيرات:** «اسقِ النباتات كل 3 أيام»، «اتصل بالجدة يومي الجمعة والاثنين» — إشعار في الوقت الذي تختاره، وزر «تم» في الصفحة الرئيسية، وآخر 7 مرات أمامك.
-- **الطقس** في الصفحة الرئيسية (مدينتك وحالة الطقس والحرارة)، و**هل تعلم؟** — معلومة مدهشة جديدة كل مرة تفتح التطبيق.
-- **خصّصه كما تحب:** رتّب بطاقات الصفحة الرئيسية وأخفِ ما لا تريده واختر عرض كل بطاقة، واطوِ الشريط الجانبي إلى أيقونات (**Ctrl + \\**)، ورتّب الصفحات أو أخفِها.
-- **جولة ترحيب** تسألك عن اسمك ومدينتك، و**نافذة إعدادات** جديدة أوضح، و**قائمة الزر الأيمن** للنسخ واللصق والقص.
-- **الدفتر:** قلم للرسم، وتصدير الصفحة PDF، وملء الشاشة، وروابط بنص تختاره، وسحب الصور إلى سطح المكتب أو الواتساب.
-- **المؤثرات من جديد:** النافذة الشفافة تعمل الآن، وخلفيات جديدة، وتأثيرات مرور أنعم.
+- **المراجعة الأسبوعية:** زر واحد يلخّص آخر 7 أيام: المهام والعادات والمصروفات مقارنة بالأسبوع السابق ومتوسطات الصحة والتذكيرات والفواتير القادمة. احفظها كصفحة في الدفتر.
+- **الفواتير والاشتراكات:** أضف الإيجار أو الإنترنت أو أي اشتراك مرة واحدة (أسبوعي أو شهري أو سنوي). ترى المتأخر والقريب والتكلفة الشهرية والمتبقي دفعه هذا الشهر، وزر «تم الدفع» يسجّل المصروف لك.
+- **تسجيل اليوم:** ساعات النوم والمزاج والطاقة لكل يوم مع متوسط 7 أيام.
+- **قوالب الدفتر:** اجتماع، يوميات، خطة أسبوعية، ملخص مشروع، ملاحظات قراءة، قائمة تحقق، بالعربية أو الإنجليزية.
+- **رسالة التحديث والشعار:** رسالة «تحديث جاهز» تتبع الثيم والوضع الداكن والخط، وشعار أبسط.
 
 ### ماذا يقدّم نظام؟
 
-- **الصفحة الرئيسية:** يومك كله في شاشة واحدة، مع الطقس وتقدّم اليوم وأربعة أرقام مفيدة وبطاقات ترتّبها بنفسك.
+- **الصفحة الرئيسية:** يومك كله في شاشة واحدة، مع الطقس وتقدّم اليوم وأربعة أرقام مفيدة ومراجعة أسبوعية وبطاقات ترتّبها بنفسك.
 - **المهام:** أولويات وتصنيفات ومواعيد، مجمّعة حسب اليوم.
 - **التقويم:** مواعيدك مع ربط **تقويم Google أو Outlook**.
 - **العادات:** سلاسل إنجاز، وخريطة للسنة كاملة، وعدد الساعات لكل عادة.
 - **التذكيرات:** إشعارات دورية: كل يوم، أو كل عدة أيام، أو أيام محددة.
-- **المصروفات:** ميزانية شهرية، وتوزيع حسب الفئة، ومقارنة بالشهر السابق، وتصدير إلى Excel.
-- **الصحة:** يوميات طعام، وميزانية سعرات شخصية، وتمارين، ووزن وماء.
+- **المصروفات:** ميزانية شهرية، وتوزيع حسب الفئة، ومقارنة بالشهر السابق، والفواتير والاشتراكات، وتصدير إلى Excel.
+- **الصحة:** يوميات طعام، وميزانية سعرات شخصية، وتمارين، ووزن وماء، ونوم ومزاج وطاقة.
 - **الوظائف:** لوحة سحب وإفلات لطلبات التوظيف مع تذكير بالمقابلات.
-- **الدفتر:** صفحات بالصور والملفات والرسم والمصادر، وتصدير PDF.
+- **الدفتر:** صفحات بالقوالب والصور والملفات والرسم والمصادر، وتصدير PDF.
 - **مؤقّت التركيز** و**المساعد** (`Ctrl + K`): اكتب «صرفت 25 شيكل على قهوة» وسترى ما سيُضاف قبل التأكيد.
 - **ويدجت سطح المكتب** والتشغيل مع ويندوز.
 

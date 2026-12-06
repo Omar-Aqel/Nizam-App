@@ -65,9 +65,9 @@ Arabic and English · works offline · no account, no server · your data never 
 
 **Updates are automatic.** You install once; Nizam downloads new versions in the background and shows **Update ready → Install now**. If you ignore it, the update installs when you close the app. Your data is kept across updates.
 
-## Next release: 2.11
+## New in 2.11
 
-Coming soon. It will appear under [Releases](https://github.com/Omar-Aqel/Nizam-App/releases) and install itself over your current version.
+Out now. Installed copies update themselves; new installs are under [Releases](https://github.com/Omar-Aqel/Nizam-App/releases/latest).
 
 <table>
   <tr>
@@ -135,6 +135,7 @@ Everything in detail: **[FEATURES.md](FEATURES.md)**.
 
 | Version | Date | Highlights |
 |---|---|---|
+| **2.11.0** | 2026-12-06 | Weekly review, bills and subscriptions, daily sleep / mood / energy check-in, notebook templates, a flatter logo and a themed update message |
 | **2.10.0** | 2026-12-04 | A calmer design: new Geist + Vazirmatn font, new home screen with four key numbers, an orange "now" marker, calmer charts, faster habits with keyboard support, many fixes |
 | **2.9.0** | 2026-11-27 | Themes as whole looks (shapes + Arabic and Latin fonts), new Sand and Tonal themes, sharper Flat |
 | **2.8.0** | 2026-11-26 | Reminders, weather, Did you know?, customisable home screen and sidebar, new Settings, welcome tour, right-click menu, notebook drawing + PDF export, working see-through window |
@@ -175,9 +176,9 @@ Copyright © 2026 Omar Aqel. All rights reserved. Nizam is free to download and 
 
 **التحديثات تلقائية:** تثبّت التطبيق مرة واحدة، وينزّل نظام الإصدارات الجديدة في الخلفية ثم يظهر زر **«ثبّت الآن»**. بياناتك تبقى كما هي بعد كل تحديث.
 
-### الإصدار القادم 2.11
+### الجديد في الإصدار 2.11
 
-قريبًا في صفحة [الإصدارات](https://github.com/Omar-Aqel/Nizam-App/releases)، ويثبّت نفسه فوق نسختك الحالية.
+متوفر الآن. النسخ المثبّتة تتحدّث تلقائيًا، والتثبيت الجديد من صفحة [الإصدارات](https://github.com/Omar-Aqel/Nizam-App/releases/latest).
 
 <p align="center"><img src="docs/screenshots/theme-sand-ar.jpg" width="820" alt="الصفحة الرئيسية بالعربية في الثيم الرملي" /></p>
 

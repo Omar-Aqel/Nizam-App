@@ -2,7 +2,7 @@
 
 <h1 align="center">Nizam — all features · كل الميزات</h1>
 
-<p align="center">Version 2.10.0 · <a href="#english">English</a> · <a href="#بالعربية">العربية</a></p>
+<p align="center">Version 2.12.0 · <a href="#english">English</a> · <a href="#بالعربية">العربية</a></p>
 
 <p align="center"><img src="docs/screenshots/overview.jpg" width="820" alt="Nizam Overview, Graphite theme, light mode: greeting, weather, day progress, four key numbers, priorities and the schedule with a now line" /></p>
 
@@ -91,11 +91,13 @@
 
 ### Notebook
 
-- Rich pages: headings, bold / italic / underline / highlight, lists and checklists, quotes, code, dividers; **/** opens the block menu.
+- Rich pages: headings, bold / italic / underline / highlight, **text colours, highlight colours and sizes**, sub- / superscript, alignment and a forced text direction, lists and checklists, quotes, code, dividers; **/** opens the block menu.
 - **Named links**, **images** (paste, drag, copy out, drag to the desktop or WhatsApp), **attached files** up to 25 MB (PDF viewer, video, audio, text in the page).
 - **Drawing pen** over the page: pen, highlighter, eraser, colours and sizes, undo / redo.
 - **Sources** section per page; plain, lined, grid or dotted paper with text on the lines.
 - Full screen (Esc exits), page list on the left, right or hidden, customisable toolbar, **export a page as PDF**, Markdown download, pin, search, duplicate.
+- **Blocks:** tables, callouts, collapsible toggles and two or three columns.
+- **Free board:** an endless sheet to pan and zoom with text, sticky notes, images, pen, highlighter, eraser and arrows; undo / redo and PNG export.
 - Arabic and English in the same page: each paragraph follows its own direction.
 
 <img src="docs/screenshots/notebook-dark.jpg" width="640" alt="Notebook page" />

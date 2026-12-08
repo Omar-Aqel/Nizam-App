@@ -2,6 +2,25 @@
 
 Release notes for Nizam. The latest installer is on the [releases page](https://github.com/Omar-Aqel/Nizam-App/releases/latest).
 
+### v2.12.0 — 2026-12-07
+
+- **Text control:** text colour, highlight colours, text size, sub- and superscript, alignment (start / centre / end / justify, logical so it follows the text direction) and a button to force a paragraph right-to-left or left-to-right.
+- **New blocks:** tables, callouts (info, success, warning, idea), collapsible toggles and two or three columns, from the *Insert block* button or the `/` menu. Included in Markdown and PDF export.
+- **Free board:** *Templates → Free board* is an endless sheet you pan and zoom, with text, sticky notes, images, pen, highlighter, eraser and arrows placed anywhere, undo / redo and PNG export. Images stay in IndexedDB and travel with export, import and backups.
+- **Tests:** two more Playwright flows cover the rich blocks and the board.
+
+### v2.11.0 — 2026-12-06
+
+- **Weekly review:** a *Weekly review* button on the Overview summarises the last seven days from your own data: tasks due, habit check-ins, spending against the week before, health averages, reminders ticked, and bills coming up. *Save as notebook page* turns it into a page with a "Next week" checklist.
+- **Bills & subscriptions:** on Expenses. Add rent, internet or a subscription once (weekly, monthly or yearly). The list shows what is due or overdue, what it all costs per month and what is left to pay this month. *Mark paid* ticks that due date and logs the expense for you. Included in export, import, backups and sample data.
+- **Daily check-in:** on Health. Hours slept, mood and energy for the day, with a 7-day average. Stored on the day's health log, so it travels with exports and backups.
+- **Notebook templates:** *Templates* next to *New page*: meeting notes, daily journal, weekly plan, project brief, reading notes and a checklist, in Arabic or English.
+- **Update message redesigned:** it now uses the dialog surface, so it follows the design style, colour theme, dark mode, font and RTL like everything else.
+- **Flatter logo:** the mark is now a flat-cut geometric N in solid off-white on a solid graphite tile, with the orange "now" dot; no gradient or glow. App, installer and Android icons are regenerated.
+- **Wordmark:** the mark with the app name ("نظام" / "Nizam") on the welcome screen and in Settings → About.
+- **Icons:** full-bleed maskable icons (192 and 512) for Android's adaptive icons.
+- **Tests:** `npm run test:e2e` runs Playwright tests against a throwaway dev server (Edge, no download needed).
+
 ### v2.10.0 — a calmer, sharper design
 
 - **New default font:** Geist for English and numbers, Vazirmatn for Arabic, with taller Arabic line heights so letters and marks are never cut. Classic users who never changed the font move to it once; other themes keep their fonts.

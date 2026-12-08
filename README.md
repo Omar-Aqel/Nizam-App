@@ -65,7 +65,15 @@ Arabic and English · works offline · no account, no server · your data never 
 
 **Updates are automatic.** You install once; Nizam downloads new versions in the background and shows **Update ready → Install now**. If you ignore it, the update installs when you close the app. Your data is kept across updates.
 
-## New in 2.11
+## New in 2.12
+
+A freer notebook. Out now; installed copies update themselves.
+
+- **More control over text:** text colour, highlight colours, size, sub- and superscript, alignment that follows the text direction, and a button to force right-to-left or left-to-right.
+- **New blocks:** tables, callouts, collapsible toggles and two or three columns, from the *Insert block* button or the `/` menu.
+- **Free board:** *Templates → Free board* is an endless sheet to pan and zoom: text, sticky notes, images, pen, highlighter, eraser and arrows anywhere, with undo / redo and PNG export.
+
+## Earlier: 2.11
 
 Out now. Installed copies update themselves; new installs are under [Releases](https://github.com/Omar-Aqel/Nizam-App/releases/latest).
 
@@ -135,6 +143,7 @@ Everything in detail: **[FEATURES.md](FEATURES.md)**.
 
 | Version | Date | Highlights |
 |---|---|---|
+| **2.12.0** | 2026-12-07 | Notebook freedom: text colours, sizes and alignment, tables, callouts, toggles and columns, and a free board page with sticky notes, images, pen and arrows |
 | **2.11.0** | 2026-12-06 | Weekly review, bills and subscriptions, daily sleep / mood / energy check-in, notebook templates, a flatter logo and a themed update message |
 | **2.10.0** | 2026-12-04 | A calmer design: new Geist + Vazirmatn font, new home screen with four key numbers, an orange "now" marker, calmer charts, faster habits with keyboard support, many fixes |
 | **2.9.0** | 2026-11-27 | Themes as whole looks (shapes + Arabic and Latin fonts), new Sand and Tonal themes, sharper Flat |
@@ -176,6 +185,12 @@ Copyright © 2026 Omar Aqel. All rights reserved. Nizam is free to download and 
 
 **التحديثات تلقائية:** تثبّت التطبيق مرة واحدة، وينزّل نظام الإصدارات الجديدة في الخلفية ثم يظهر زر **«ثبّت الآن»**. بياناتك تبقى كما هي بعد كل تحديث.
 
+### الجديد في الإصدار 2.12
+
+- **تحكم أكبر بالنص:** لون النص والتظليل وحجم الخط والحرف المرتفع والمنخفض ومحاذاة تتبع اتجاه النص وزر لفرض اتجاه الفقرة.
+- **كتل جديدة:** جداول وتنبيهات ملوّنة وأقسام قابلة للطي وأعمدة، من زر «إدراج» أو قائمة `/`.
+- **لوحة حرة:** من «القوالب ← لوحة حرة»: مساحة لا نهائية فيها نص وملاحظات لاصقة وصور وقلم وأسهم، مع تراجع وإعادة وتصدير PNG.
+
 ### الجديد في الإصدار 2.11
 
 متوفر الآن. النسخ المثبّتة تتحدّث تلقائيًا، والتثبيت الجديد من صفحة [الإصدارات](https://github.com/Omar-Aqel/Nizam-App/releases/latest).
@@ -198,7 +213,7 @@ Copyright © 2026 Omar Aqel. All rights reserved. Nizam is free to download and 
 - **المصروفات:** ميزانية شهرية، وتوزيع حسب الفئة، ومقارنة بالشهر السابق، والفواتير والاشتراكات، وتصدير إلى Excel.
 - **الصحة:** يوميات طعام، وميزانية سعرات شخصية، وتمارين، ووزن وماء، ونوم ومزاج وطاقة.
 - **الوظائف:** لوحة سحب وإفلات لطلبات التوظيف مع تذكير بالمقابلات.
-- **الدفتر:** صفحات بالقوالب والصور والملفات والرسم والمصادر، وتصدير PDF.
+- **الدفتر:** صفحات بالقوالب والصور والملفات والرسم والمصادر والجداول والأعمدة، ولوحة حرة، وتصدير PDF.
 - **مؤقّت التركيز** و**المساعد** (`Ctrl + K`): اكتب «صرفت 25 شيكل على قهوة» وسترى ما سيُضاف قبل التأكيد.
 - **ويدجت سطح المكتب** والتشغيل مع ويندوز.
 

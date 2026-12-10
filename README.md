@@ -32,7 +32,7 @@ English, Arabic and Hebrew · works offline · no account, no server · your dat
 
 **A gallery of notebook templates.** *Templates* opens 17 page layouts in four groups, each card drawing the real shape of its page. They follow what you know from Notion and Word: property tables at the top, callouts, columns, toggles and checklists.
 
-<p align="center"><img src="docs/screenshots/templates.jpg" width="820" alt="Template gallery with a search box, group filters and cards that preview each page's layout" /></p>
+<p align="center"><img src="docs/screenshots/template-gallery.jpg" width="820" alt="Template gallery with a search box, group filters and cards that preview each page's layout" /></p>
 
 | Group | Templates |
 |---|---|
@@ -86,7 +86,7 @@ Five themes, each a whole look with its own shapes and fonts (Classic, Sand, Ton
 <table>
   <tr>
     <td width="50%"><img src="docs/screenshots/theme-depths.jpg" alt="Ocean Depths palette: navy hero, teal accents" /></td>
-    <td width="50%"><img src="docs/screenshots/theme-tonal.jpg" alt="Tonal theme in Nizam Indigo with the apricot accent" /></td>
+    <td width="50%"><img src="docs/screenshots/theme-tonal-indigo.jpg" alt="Tonal theme in Nizam Indigo with the apricot accent" /></td>
   </tr>
   <tr>
     <td><img src="docs/screenshots/theme-sand.jpg" alt="Sand theme: cream paper, deep green banner, lavender accent button, serif headings" /></td>

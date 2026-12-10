@@ -107,7 +107,7 @@
 - Full screen (Esc exits), page list on the left, right or hidden, customisable toolbar, **export a page as PDF**, Markdown download, pin, search, duplicate.
 - Arabic and English in the same page: each paragraph follows its own direction.
 
-<img src="docs/screenshots/templates.jpg" width="640" alt="Template gallery: search, group filters and template cards that preview each page's layout" />
+<img src="docs/screenshots/template-gallery.jpg" width="640" alt="Template gallery: search, group filters and template cards that preview each page's layout" />
 
 <img src="docs/screenshots/notebook-dark.jpg" width="640" alt="Notebook page" />
 

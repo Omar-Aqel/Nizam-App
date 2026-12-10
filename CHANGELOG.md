@@ -2,6 +2,17 @@
 
 Release notes for Nizam. The latest installer is on the [releases page](https://github.com/Omar-Aqel/Nizam-App/releases/latest).
 
+### v2.13.0 — 2026-12-10
+
+- **Hebrew:** Nizam is now in English, Arabic and Hebrew. Hebrew is laid out right to left like Arabic and covers the whole interface, notifications, the right-click menu, notebook templates and the *Did you know?* facts. Hebrew text uses Heebo next to every font choice. Sample data and the assistant's commands stay in English or Arabic.
+- **Globe language menu:** the language button at the bottom of the sidebar is now a globe that opens a menu with the three languages, each in its own script. On phones the *More* sheet has the same choice; the command palette lists one command per language.
+- **Pause or archive a habit:** pause a habit for a week, two weeks, a month or three months (it comes back by itself on that day) or archive it until you bring it back. Habits on hold leave the Overview, the sidebar badge, the desktop widget, the weekly review and the focus timer, keep their history, and sit under *Paused and archived* on the Habits page with *Bring back*. Included in export, import and backups.
+- **Template gallery:** *Templates* opens a searchable gallery of 17 templates in four groups: Personal (daily journal, weekly plan, goals, trip planner, recipe, checklist), Work (meeting notes, one-on-one, project brief, status report, decision record), Study (Cornell lecture notes, book notes, exam prep) and Documents (formal letter, memo, résumé). Each card draws the real layout of its page instead of an emoji. Templates use property tables, callouts, columns and toggles, in all three languages.
+- **Template dates:** dated templates now put the real date in the title ("Meeting — 10 Dec 2026") instead of "Today".
+- **Ocean Depths palette:** deep navy, teal and seafoam, under *Settings → Appearance → Fine-tune*.
+- **Nizam Indigo:** the accent is now a warm apricot instead of cyan; two saturated cool colours side by side were hard on the eyes.
+- **Tests:** Playwright checks the gallery, every template in every language against the editor schema, pausing and restoring a habit, and switching to Hebrew.
+
 ### v2.12.0 — 2026-12-07
 
 - **Text control:** text colour, highlight colours, text size, sub- and superscript, alignment (start / centre / end / justify, logical so it follows the text direction) and a button to force a paragraph right-to-left or left-to-right.

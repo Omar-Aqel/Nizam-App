@@ -2,7 +2,7 @@
 
 <h1 align="center">Nizam — all features · كل الميزات</h1>
 
-<p align="center">Version 2.12.0 · <a href="#english">English</a> · <a href="#بالعربية">العربية</a></p>
+<p align="center">Version 2.13.0 · <a href="#english">English</a> · <a href="#بالعربية">العربية</a></p>
 
 <p align="center"><img src="docs/screenshots/overview.jpg" width="820" alt="Nizam Overview, Graphite theme, light mode: greeting, weather, day progress, four key numbers, priorities and the schedule with a now line" /></p>
 
@@ -17,6 +17,8 @@
 [Overview](#overview) · [Tasks](#tasks) · [Calendar](#calendar) · [Habits](#habits) · [Reminders](#reminders) · [Expenses](#expenses) · [Health](#health) · [Jobs](#jobs) · [Notebook](#notebook) · [Focus timer](#focus-timer) · [Assistant](#assistant-ctrl--k) · [Navigation](#navigation-and-layout) · [Appearance](#appearance) · [Effects](#effects) · [Desktop app](#desktop-app) · [Your data](#your-data) · [Languages](#languages-and-accessibility)
 
 ### Overview
+
+- **Weekly review:** a summary of the last seven days across tasks, habits, spending, health, reminders and bills, which can be saved as a notebook page.
 
 <img src="docs/screenshots/overview-dark.jpg" width="640" alt="Overview in dark mode" />
 
@@ -54,6 +56,7 @@
 - **Time per habit:** +15 m, +30 m, +1 h or exact minutes, for any day; totals per habit and year.
 - A colour, description and resource links (a course, a playlist) for each habit.
 - Finished focus-timer sessions can count toward a habit.
+- **Pause or archive a habit** (2.13): pause it for a week, two weeks, a month or three months and it comes back by itself, or archive it until you bring it back. It leaves the Overview, the sidebar badge, the desktop widget, the weekly review and the focus timer, and keeps its whole history under *Paused and archived*.
 
 <img src="docs/screenshots/habits.jpg" width="640" alt="Habits page with year heatmaps" />
 
@@ -68,12 +71,16 @@
 
 ### Expenses
 
+- **Bills & subscriptions:** weekly, monthly or yearly bills with what is due or overdue, the monthly cost and what is left to pay this month. *Mark paid* ticks the due date and logs the expense.
+
 - Monthly budget, spending by category, browse months, trend chart, daily average and month-end projection, comparison with last month.
 - **CSV export** that opens correctly in Excel (UTF-8).
 
 <img src="docs/screenshots/expenses.jpg" width="640" alt="Expenses page" />
 
 ### Health
+
+- **Daily check-in:** hours slept, mood and energy for the day, with a 7-day average.
 
 - **Food diary** per meal with calories and macros per food, servings, recent foods, copy yesterday's meal; calories from macros (4/4/9).
 - **Personal calorie budget** from sex, age, height, weight, activity and weekly pace (Mifflin-St Jeor).
@@ -91,14 +98,16 @@
 
 ### Notebook
 
-- Rich pages: headings, bold / italic / underline / highlight, **text colours, highlight colours and sizes**, sub- / superscript, alignment and a forced text direction, lists and checklists, quotes, code, dividers; **/** opens the block menu.
+- **Template gallery** (2.13): 17 templates in four groups, each with a preview of its layout and a search box. Personal: daily journal, weekly plan, goals, trip planner, recipe, checklist. Work: meeting notes, one-on-one, project brief, status report, decision record. Study: Cornell lecture notes, book notes, exam prep. Documents: formal letter, memo, résumé. They use the notebook's tables, callouts, columns and toggles, the way Notion and Word templates do, and come in English, Arabic and Hebrew. Dated templates get today's date in the title.
+
+- Rich pages: headings, bold / italic / underline / highlight, lists and checklists, quotes, code, dividers; **/** opens the block menu.
 - **Named links**, **images** (paste, drag, copy out, drag to the desktop or WhatsApp), **attached files** up to 25 MB (PDF viewer, video, audio, text in the page).
 - **Drawing pen** over the page: pen, highlighter, eraser, colours and sizes, undo / redo.
 - **Sources** section per page; plain, lined, grid or dotted paper with text on the lines.
 - Full screen (Esc exits), page list on the left, right or hidden, customisable toolbar, **export a page as PDF**, Markdown download, pin, search, duplicate.
-- **Blocks:** tables, callouts, collapsible toggles and two or three columns.
-- **Free board:** an endless sheet to pan and zoom with text, sticky notes, images, pen, highlighter, eraser and arrows; undo / redo and PNG export.
 - Arabic and English in the same page: each paragraph follows its own direction.
+
+<img src="docs/screenshots/templates.jpg" width="640" alt="Template gallery: search, group filters and template cards that preview each page's layout" />
 
 <img src="docs/screenshots/notebook-dark.jpg" width="640" alt="Notebook page" />
 
@@ -109,7 +118,7 @@
 
 ### Assistant (Ctrl + K)
 
-- Type a sentence in Arabic or English — "صرفت 25 شيكل على قهوة", "add task call the bank tomorrow" — and see exactly what will be created before pressing Enter.
+- Type a sentence in Arabic or English (the assistant reads these two languages, also when the app is in Hebrew) — "صرفت 25 شيكل على قهوة", "add task call the bank tomorrow" — and see exactly what will be created before pressing Enter.
 - Also opens pages and settings, switches language or theme, exports data. Rule-based and on-device; voice input in Chrome / Edge.
 
 ### Navigation and layout
@@ -124,7 +133,8 @@
 ### Appearance
 
 - **Five themes, each a whole look** (colours, shapes, buttons, Arabic + Latin fonts): Classic, Sand, Tonal, Soft (One UI) and Flat. Light and dark mode.
-- **Fine-tune:** five colour palettes (Forest & Gold, Sand, Nizam Indigo, Azure & Navy, Graphite) and **10 fonts** (default: Geist for English and numbers + Vazirmatn for Arabic), three text sizes, a *Reduce animations* switch.
+- **Fine-tune:** six colour palettes (Forest & Gold, Sand, Nizam Indigo, Azure & Navy, Graphite, Ocean Depths) and **10 fonts** (default: Geist for English and numbers + Vazirmatn for Arabic; Heebo for Hebrew in every font), three text sizes, a *Reduce animations* switch.
+- **Ocean Depths** (2.13): deep navy, teal and seafoam. **Nizam Indigo** now pairs its indigo with a warm apricot accent instead of cyan.
 - Serif headings in the Sand theme: EB Garamond, Noto Naskh Arabic for Arabic.
 - **Settings** in one large window with the sections listed on the side.
 
@@ -154,7 +164,8 @@
 
 ### Languages and accessibility
 
-- Arabic (right to left) and English, switch at any time; numbers always in Latin digits.
+- **Three languages:** English, Arabic and Hebrew (2.13). Arabic and Hebrew lay the whole app out right to left. Pick one from the globe button at the bottom of the sidebar, the phone's *More* sheet or the command palette. Numbers always use Latin digits.
+- Hebrew covers the whole interface, notifications, the right-click menu, notebook templates and the *Did you know?* facts. Sample data and the assistant's commands stay in English or Arabic.
 - Keyboard navigation, focus rings, screen-reader labels, 44 px touch targets, respects *reduce motion*.
 
 ---
@@ -197,6 +208,7 @@
 - **من لوحة المفاتيح:** Tab للوصول إلى الخريطة، والأسهم للتنقل بين الأيام، وHome / End لأول السنة واليوم، وEnter لتعديل اليوم.
 - **الوقت لكل عادة** لأي يوم، مع المجموع لكل عادة وكل سنة، ولون ووصف وروابط لكل عادة.
 - جلسات مؤقت التركيز يمكن أن تُحسب لعادة.
+- **تأجيل العادة أو أرشفتها** (2.13): أجّلها أسبوعًا أو أسبوعين أو شهرًا أو ثلاثة أشهر فتعود وحدها، أو أرشفها حتى تعيدها بنفسك. تختفي من الصفحة الرئيسية والقائمة والأداة والمراجعة الأسبوعية، ويبقى سجلّها كاملًا.
 
 ### التذكيرات
 
@@ -223,6 +235,7 @@
 
 ### الدفتر
 
+- **معرض القوالب** (2.13): 17 قالبًا في أربع مجموعات (شخصي، عمل، دراسة، مستندات) مع معاينة لشكل كل صفحة وبحث، منها اليوميات والأهداف ومخطط الرحلة والوصفة واجتماع ولقاء فردي وتقرير حالة وسجل قرار وملاحظات كورنيل والتحضير للامتحان والرسالة الرسمية والمذكرة والسيرة الذاتية، بالعربية والإنجليزية والعبرية.
 - صفحات منسّقة: عناوين، تنسيق النص، قوائم ومهام، اقتباس، كود، وفواصل؛ اكتب **/** لقائمة العناصر.
 - **روابط بنص تختاره**، **صور** (لصق وسحب ونسخ وسحبها لسطح المكتب أو الواتساب)، و**ملفات مرفقة** حتى 25 ميغابايت.
 - **قلم للرسم** فوق الصفحة مع ممحاة وألوان وأحجام.
@@ -247,7 +260,7 @@
 ### المظهر
 
 - خمسة ثيمات، كل واحد شكل كامل بألوانه وأشكاله وخطوطه العربية والإنجليزية: الكلاسيكي، الرملي (عناوين بخط النسخ)، النغمي (Material)، الناعم (One UI) والمسطّح. وضع فاتح وداكن.
-- تخصيص اختياري: خمس باقات ألوان و10 خطوط (الافتراضي Vazirmatn للعربية وGeist للإنجليزية والأرقام)، وثلاثة أحجام للنص.
+- تخصيص اختياري: ست باقات ألوان (منها «أعماق المحيط» الجديدة) و10 خطوط (الافتراضي Vazirmatn للعربية وGeist للإنجليزية والأرقام)، وثلاثة أحجام للنص.
 - **الإعدادات** في نافذة واحدة كبيرة والأقسام على الجانب.
 
 ### المؤثرات
@@ -266,6 +279,10 @@
 - **نسخ احتياطية تلقائية** ونسخة قبل كل استيراد أو استعادة، والاستعادة من الإعدادات.
 - تصدير واستيراد ملف JSON للنقل بين الأجهزة، والصور والملفات معه.
 - الميزات الوحيدة التي تتصل بالإنترنت اختيارية: الطقس (للمدينة التي تختارها) وربط التقويم.
+
+### اللغات
+
+- **ثلاث لغات:** العربية والإنجليزية والعبرية (2.13)، من زر الكرة الأرضية أسفل القائمة الجانبية. العربية والعبرية من اليمين لليسار، والأرقام دائمًا بالأرقام اللاتينية.
 
 </div>
 
